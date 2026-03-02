@@ -1,0 +1,82 @@
+# =============================================================================
+# Operating System
+# =============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# =============================================================================
+# IDEs and Editors
+# =============================================================================
+
+# VS Code (keep launch.json and tasks.json)
+/.vscode/*
+!/.vscode/launch.json
+!/.vscode/tasks.json
+
+# JetBrains
+/.idea/
+
+# Vim
+**/*.swp
+**/*.swo
+**/*.swn
+
+# Emacs
+**/#*#
+**/.#*
+
+# =============================================================================
+# Go
+# =============================================================================
+
+**/bin/
+**/vendor/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+cotacoes.db
+cotacao.txt
+
+# =============================================================================
+# Environment Files
+# =============================================================================
+
+**/.env
+**/.env.*
+!**/.env.example
+
+# =============================================================================
+# LLM Assistants (Claude/Codex/Gemini)
+# =============================================================================
+
+# Only ignore at root level (not in subdirectories)
+/.agent/
+/.claude/
+/.codex/
+/.gemini/
+/AGENTS.md
+/CLAUDE.md
+/CONTINUITY.md
+
+# Agent team intermediate state (ignored in any subfolder)
+.prep/
